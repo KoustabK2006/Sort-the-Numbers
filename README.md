@@ -61,6 +61,8 @@ Sort-the-Numbers/
 ├── style.css         # Game styling and responsive breakpoints
 ├── logo-style.css    # Lotus logo styling and animations
 ├── main.js           # Game logic, shuffle, moves, timer and win check
+├── LICENSE
+├── README.md
 └── images/
     ├── background1.jpg
     ├── background2.jpg
